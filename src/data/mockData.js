@@ -1,0 +1,42 @@
+export const mockData = [
+  {
+    id: 1,
+    name: "John Snow",
+    email: "john123@gmail.com",
+    age: 40,
+    phone: "(234) 803 233 4389",
+    access: "admin",
+  },
+  {
+    id: 2,
+    name: "Emmanuel Bobby",
+    email: "emmabob@gmail.com",
+    age: 42,
+    phone: "(234) 803 342 2989",
+    access: "manager",
+  },
+  {
+    id: 3,
+    name: "Joy Ekong",
+    email: "joyeko04@gmail.com",
+    age: 35,
+    phone: "(234) 800 432 4345",
+    access: "Secretary",
+  },
+  {
+    id: 4,
+    name: "Abasifiok ",
+    email: "john123@gmail.com",
+    age: 30,
+    phone: "(234) 803 233 4389",
+    access: "admin",
+  },
+  {
+    id: 1,
+    name: "John Snow",
+    email: "john123@gmail.com",
+    age: 40,
+    phone: "(234) 803 233 4389",
+    access: "admin",
+  },
+]
